@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #f4ebe2;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #4a3b2a;
+    font-size: 18px;
+}
+
+.nav-link:hover {
+    color: #8b6b4a;
+}
+
+.extra-text {
+    font-size: 16px;
+    color: #4a3b2a;
+}
+
+.menu-btn {
+    font-size: 20px;
+}
